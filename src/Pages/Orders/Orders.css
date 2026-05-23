@@ -1,0 +1,218 @@
+.orders-page-wrapper {
+    padding: 2rem 0 5rem;
+    background: var(--bg-color);
+    min-height: 100vh;
+}
+
+.page-header-flex {
+    margin-bottom: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.page-title {
+    font-size: 2.25rem;
+    font-weight: 800;
+}
+
+.page-title span {
+    color: var(--text-muted);
+    font-size: 1.25rem;
+    font-weight: 500;
+}
+
+.empty-orders-state {
+    text-align: center;
+    padding: 6rem 2rem;
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+}
+
+.empty-icon {
+    font-size: 5rem;
+    color: var(--border-color);
+    margin-bottom: 1.5rem;
+}
+
+.browse-shop-btn {
+    display: inline-block;
+    margin-top: 2rem;
+    background: var(--grad-primary);
+    color: white;
+    padding: 1rem 2.5rem;
+    border-radius: var(--radius-full);
+    font-weight: 700;
+}
+
+/* Order Premium Card */
+.order-premium-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 2.5rem;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.order-premium-card:hover {
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+}
+
+.order-card-header {
+    padding: 1.5rem 2rem;
+    background: var(--bg-color);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-meta-left {
+    display: flex;
+    gap: 3rem;
+}
+
+.meta-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.meta-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.meta-value {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.meta-value.total {
+    color: var(--primary-color);
+    font-size: 1.125rem;
+    font-weight: 800;
+}
+
+/* Status Pills */
+.status-pill {
+    padding: 0.5rem 1.25rem;
+    border-radius: var(--radius-full);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.status-pill.pending { background: #fef9c3; color: #854d0e; }
+.status-pill.confirmed { background: #dcfce7; color: #166534; }
+.status-pill.shipped { background: #dbeafe; color: #1e40af; }
+.status-pill.delivered { background: #ecfdf5; color: #059669; }
+.status-pill.cancelled { background: #fee2e2; color: #991b1b; }
+
+.order-card-body {
+    padding: 2rem;
+}
+
+.order-product-item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.order-product-item:last-child {
+    border-bottom: none;
+}
+
+.order-product-item img {
+    width: 80px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-sm);
+}
+
+.product-info {
+    flex: 1;
+}
+
+.product-info h4 {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.digital-tag {
+    display: inline-block;
+    margin-top: 0.5rem;
+    padding: 0.2rem 0.6rem;
+    background: #fdf2f8;
+    color: #db2777;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 4px;
+}
+
+.order-card-footer {
+    padding: 1.5rem 2rem;
+    background: var(--bg-color);
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment-info {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.order-actions-premium {
+    display: flex;
+    gap: 1rem;
+}
+
+.track-btn, .invoice-download-btn, .cancel-order-btn {
+    padding: 0.625rem 1.25rem;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: var(--transition);
+}
+
+.track-btn {
+    background: var(--grad-primary);
+    color: white;
+}
+
+.invoice-download-btn {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+}
+
+.cancel-order-btn {
+    background: #fff1f2;
+    color: #e11d48;
+}
+
+@media (max-width: 768px) {
+    .order-card-header { flex-direction: column; gap: 1.5rem; align-items: flex-start; }
+    .order-meta-left { gap: 1.5rem; flex-wrap: wrap; }
+    .order-card-footer { flex-direction: column; gap: 1.5rem; align-items: flex-start; }
+}

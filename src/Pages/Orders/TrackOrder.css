@@ -1,0 +1,233 @@
+.track-order-wrapper {
+    padding: 2rem 0;
+    min-height: 90vh;
+    background-color: var(--background-color-secondary, #f8fafc);
+}
+
+.track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 2rem;
+}
+
+.track-id-group h1 {
+    font-size: 2rem;
+    margin-top: 0.5rem;
+}
+
+.track-id-group h1 span {
+    color: var(--primary-color, #2563eb);
+    font-weight: 400;
+}
+
+.back-link {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--text-color-secondary, #64748b);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.back-link:hover {
+    color: var(--primary-color);
+}
+
+.track-content-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.card {
+    background: white;
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+/* Stepper */
+.status-stepper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4rem;
+    position: relative;
+    padding: 0 2rem;
+}
+
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+    position: relative;
+    flex: 1;
+}
+
+.step-icon-wrapper {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    background: #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: #64748b;
+    border: 4px solid white;
+    transition: all 0.3s;
+}
+
+.step.completed .step-icon-wrapper {
+    background: var(--primary-color);
+    color: white;
+}
+
+.step.active .step-icon-wrapper {
+    background: white;
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.1);
+}
+
+.step-label {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.step-label span {
+    display: block;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.step-label small {
+    color: #64748b;
+}
+
+.step-connector {
+    position: absolute;
+    top: 1.75rem;
+    left: 50%;
+    width: 100%;
+    height: 3px;
+    background: #e2e8f0;
+    z-index: -1;
+}
+
+.step.completed .step-connector {
+    background: var(--primary-color);
+}
+
+/* Timeline */
+.tracking-timeline {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 2rem;
+}
+
+.history-list {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.history-item {
+    display: flex;
+    gap: 1.5rem;
+    position: relative;
+}
+
+.history-point {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 50%;
+    background: var(--primary-color);
+    margin-top: 0.5rem;
+    flex-shrink: 0;
+}
+
+.history-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 0.35rem;
+    top: 1.5rem;
+    bottom: -1rem;
+    width: 1px;
+    background: #e2e8f0;
+}
+
+.history-details {
+    flex: 1;
+}
+
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.25rem;
+}
+
+.history-status {
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+.history-time {
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.history-comment {
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+/* Sidebar cards */
+.info-card:not(:last-child) {
+    margin-bottom: 1.5rem;
+}
+
+.info-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+    color: #64748b;
+}
+
+.summary-row.coins {
+    color: #059669;
+}
+
+.summary-row.final {
+    border-top: 1px solid #e2e8f0;
+    padding-top: 0.75rem;
+    margin-top: 0.75rem;
+    color: #1e293b;
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+    .track-content-grid {
+        grid-template-columns: 1fr;
+    }
+    .track-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+    .status-stepper {
+        padding: 0;
+    }
+}

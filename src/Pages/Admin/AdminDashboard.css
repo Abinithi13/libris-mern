@@ -1,0 +1,344 @@
+.admin-dashboard-view {
+    padding: 1rem;
+    animation: fadeIn 0.5s ease;
+}
+
+.admin-view-header {
+    margin-bottom: 2.5rem;
+}
+
+.admin-view-header h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 0.5rem;
+}
+
+.admin-view-header p {
+    color: var(--text-muted);
+}
+
+/* Modal Styles */
+.admin-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.admin-modal {
+    background: var(--bg-card);
+    width: 90%;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-premium);
+}
+
+.admin-modal .modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    position: sticky;
+    top: 0;
+    background: var(--bg-card);
+    z-index: 10;
+}
+
+.admin-modal .modal-header h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.admin-modal .close-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--text-muted);
+}
+
+.admin-form {
+    padding: 1.5rem;
+}
+
+.admin-form .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.admin-form .form-group.full {
+    grid-column: span 2;
+}
+
+.admin-form .form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.admin-form .form-group input,
+.admin-form .form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-sm);
+    font-family: inherit;
+    font-size: 0.9375rem;
+}
+
+.admin-form .form-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* Stats Grid */
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.stat-card {
+    background: var(--bg-card);
+    padding: 1.75rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: var(--transition);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-premium);
+    border-color: var(--primary-color);
+}
+
+.stat-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+.stat-icon.revenue { background: #ecfdf5; color: #059669; }
+.stat-icon.orders { background: #eff6ff; color: #2563eb; }
+.stat-icon.active-rentals { background: #fdf2f8; color: #db2777; }
+.stat-icon.books { background: #f5f3ff; color: #7c3aed; }
+.stat-icon.overdue { background: #fff1f2; color: #e11d48; }
+
+.overdue-alert {
+    border-color: #fca5a5;
+    background: #fffafa;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin-bottom: 0.25rem;
+}
+
+.stat-value {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--text-main);
+}
+
+/* Dashboard Grid */
+.admin-dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 2rem;
+}
+
+.dashboard-section {
+    padding: 1.5rem;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.section-header h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.view-all-btn {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    padding: 0.5rem 1rem;
+    border-radius: var(--radius-sm);
+    transition: var(--transition);
+}
+
+.view-all-btn:hover {
+    background: rgba(79, 70, 229, 0.05);
+}
+
+/* Table Styles */
+.admin-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.admin-table th {
+    text-align: left;
+    padding: 1rem;
+    font-size: 0.8125rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.admin-table td {
+    padding: 1.25rem 1rem;
+    font-size: 0.9375rem;
+    color: var(--text-main);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.id-cell {
+    font-family: monospace;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+.table-user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.table-user-info small {
+    color: var(--text-muted);
+}
+
+.price-cell {
+    font-weight: 700;
+}
+
+.status-pill {
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: capitalize;
+}
+
+.status-pill.completed { background: #dcfce7; color: #166534; }
+.status-pill.pending { background: #fef9c3; color: #854d0e; }
+.status-pill.shipped { background: #dbeafe; color: #1e40af; }
+
+.overdue-row td {
+    color: #e11d48;
+}
+
+.late-days {
+    font-weight: 800;
+}
+
+.delivery-status-badge {
+    padding: 0.25rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.delivery-status-badge.Pending { background: #f1f2f6; color: #57606f; }
+.delivery-status-badge.Assigned { background: #e3f2fd; color: #1976d2; }
+.delivery-status-badge.Picked\ Up { background: #fff3e0; color: #f57c00; }
+.delivery-status-badge.Out\ for\ Delivery { background: #f3e5f5; color: #7b1fa2; }
+.delivery-status-badge.Delivered { background: #e8f5e9; color: #2e7d32; }
+.delivery-status-badge.Failed { background: #ffebee; color: #c62828; }
+
+/* Responsive */
+@media (max-width: 1200px) {
+    .admin-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .admin-view-header h1 {
+        font-size: 1.5rem;
+    }
+}
+
+.alert-section {
+    border-left: 5px solid #ef4444;
+}
+
+.alert-badge {
+    background: #fee2e2;
+    color: #ef4444;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.alert-row {
+    background: #fffcfc;
+}
+
+.stock-count.critical {
+    color: #ef4444;
+    font-weight: 700;
+}
+
+.restock-link {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.restock-link:hover {
+    text-decoration: underline;
+}
+
+.table-book-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.table-book-info small {
+    color: #64748b;
+}
